@@ -316,43 +316,43 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 /***************
  MARK: Colours!
 ***************/
-#define HSV_FOCUS_PINK 232, 87, 243
-#define HSV_FOCUS_BLUE 163, 132, 214
-#define HSV_FRMX_PURPLE 182, 109, 248
-#define HSV_RUDE_GRASS 64, 80, 146
-#define HSV_RUDE_BROWN 20, 83, 172
-#define HSV_RUDE_BLUE 142, 139, 253
-#define HSV_LEMON_YELLOW 29, 103, 238
-#define HSV_PIP_YELLOW 33, 147, 240
+#define HSV_FOCUS_PINK 232, 87, 243         // rgb(243, 160, 204)
+#define HSV_FOCUS_BLUE 163, 132, 214        // rgb(103, 122, 214)
+#define HSV_FRMX_PURPLE 182, 109, 248       // rgb(171, 142, 248)
+#define HSV_RUDE_GRASS 64, 80, 146          // rgb(123, 146, 100)
+#define HSV_RUDE_BROWN 20, 83, 172          // rgb(172, 142, 116)
+#define HSV_RUDE_BLUE 142, 139, 253         // rgb(115, 206, 253)
+#define HSV_LEMON_YELLOW 29, 103, 238       // rgb(238, 207, 142)
+#define HSV_PIP_BLUE 147, 196, 213          // rgb(49, 139, 213)
 
 bool rgb_matrix_indicators_user() {
     hsv_t hsv     = rgb_matrix_get_hsv();
-    hsv_t key_hsv = (hsv_t){HSV_FOCUS_PINK};
+    hsv_t key_hsv = (hsv_t){HSV_LEMON_YELLOW};
 
     uint8_t highest_layer = get_highest_layer(layer_state | default_layer_state);
 
     // change colour based on active layer
     switch (highest_layer) {
         case _BASE:
-            hsv = (hsv_t){HSV_PIP_YELLOW};
+            hsv = (hsv_t){HSV_FRMX_PURPLE};
             break;
         case _QWERTY:
             hsv = (hsv_t){HSV_FOCUS_BLUE};
             break;
         case _NAV:
-            hsv = (hsv_t){HSV_RUDE_GRASS};
+            hsv = (hsv_t){HSV_RUDE_BLUE};
             break;
         case _MEDIA:
             hsv = (hsv_t){HSV_RUDE_BROWN};
             break;
         case _SYMBOL:
-            hsv = (hsv_t){HSV_LEMON_YELLOW};
+            hsv = (hsv_t){HSV_FOCUS_PINK};
             break;
         case _NUM:
-            hsv = (hsv_t){HSV_FRMX_PURPLE};
+            hsv = (hsv_t){HSV_PIP_BLUE};
             break;
         case _FUN:
-            hsv = (hsv_t){HSV_RUDE_BLUE};
+            hsv = (hsv_t){HSV_RUDE_GRASS};
             break;
         default:
             break;
@@ -377,11 +377,13 @@ bool rgb_matrix_indicators_user() {
         rgb_matrix_set_color(20, key_rgb.r, key_rgb.g, key_rgb.b);
     }
 
-    // row 7, 4-1 (indices 53-50)
+    // i can't figure out why RH isn't lighting if it's not connected to computer
+    // originally this would light up row 7, 4-1 (indices 53-50)
+    // i'm moving this to the left hand (16-19)
     if (highest_layer < 2) {
         for (int x = 0; x < 4; x++) {
             if (homerow_held && homerow_held & (1 << x)) {
-                uint8_t idx = 50 + x;
+                uint8_t idx = 16 + x;
                 uprintf("light %d R: %d G: %d B: %d\n", idx, key_rgb.r, key_rgb.g, key_rgb.b);
                 rgb_matrix_set_color(idx, key_rgb.r, key_rgb.g, key_rgb.b);
             }
