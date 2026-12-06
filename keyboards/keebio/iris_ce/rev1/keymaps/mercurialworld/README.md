@@ -8,4 +8,4 @@ Last built against commit https://github.com/qmk/qmk_firmware/commit/261e936c14c
 
 ## Images 
 
-![A picture of Empoleon's Iris CE from 2026. It's small.](/img/irisce.jpg)
+![A picture of Empoleon's Iris CE from 2026. It's small.](img/irisce.jpg)

@@ -8,4 +8,4 @@ Last built for the Iris SE against commit https://github.com/qmk/qmk_firmware/co
 
 ## Images 
 
-![A picture of Empoleon's Iris SE R7 from 2023. The tenting legs are no longer used.](/img/irisr7.jpg)
+![A picture of Empoleon's Iris SE R7 from 2023. The tenting legs are no longer used.](img/irisr7.jpg)
