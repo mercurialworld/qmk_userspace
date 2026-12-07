@@ -295,14 +295,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 /***************
  MARK: Colours!
 ***************/
-#define HSV_FOCUS_PINK 232, 87, 243         // rgb(243, 160, 204)
-#define HSV_FOCUS_BLUE 163, 132, 214        // rgb(103, 122, 214)
-#define HSV_FRMX_PURPLE 182, 109, 248       // rgb(171, 142, 248)
-#define HSV_RUDE_GRASS 64, 80, 146          // rgb(123, 146, 100)
-#define HSV_RUDE_BROWN 20, 83, 172          // rgb(172, 142, 116)
-#define HSV_RUDE_BLUE 142, 139, 253         // rgb(115, 206, 253)
-#define HSV_LEMON_YELLOW 29, 103, 238       // rgb(238, 207, 142)
-#define HSV_PIP_BLUE 147, 196, 213          // rgb(49, 139, 213)
+#define HSV_FOCUS_PINK 232, 87, 243   // rgb(243, 160, 204)
+#define HSV_FOCUS_BLUE 163, 132, 214  // rgb(103, 122, 214)
+#define HSV_FRMX_PURPLE 182, 109, 248 // rgb(171, 142, 248)
+#define HSV_RUDE_GRASS 64, 80, 146    // rgb(123, 146, 100)
+#define HSV_RUDE_BROWN 20, 83, 172    // rgb(172, 142, 116)
+#define HSV_RUDE_BLUE 142, 139, 253   // rgb(115, 206, 253)
+#define HSV_LEMON_YELLOW 29, 103, 238 // rgb(238, 207, 142)
+#define HSV_PIP_BLUE 147, 196, 213    // rgb(49, 139, 213)
 
 bool rgb_matrix_indicators_user() {
     hsv_t hsv     = rgb_matrix_get_hsv();
@@ -393,8 +393,8 @@ bool process_detected_host_os_user(os_variant_t detected_os) {
 
 void keyboard_post_init_user(void) {
     set_single_persistent_default_layer(_BASE);
-    debug_enable=true;
-    debug_matrix=true;
+    debug_enable = true;
+    debug_matrix = true;
 }
 
 /******************
