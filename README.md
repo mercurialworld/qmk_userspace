@@ -1,3 +1,9 @@
+# mercurialworld's QMK keymaps
+
+I found it tiring to have to fork/rebase/merge the main QMK repository just to put my own keymaps in one or two folders (and I know I have to update the repo every time I want to flash my keyboards), so I decided to fork the workspace repo instead.
+
+This fork contains my QMK configurations for the Keeb.io Iris SE Rev. 7 and the CE Rev. 1, over at [/keyboards/keebio](/keyboards/keebio/). They're... kinda the same for now, except one of them has an encoder and the other doesn't.
+
 # QMK Userspace
 
 This is a template repository which allows for an external set of QMK keymaps to be defined and compiled. This is useful for users who want to maintain their own keymaps without having to fork the [main QMK repository](https://github.com/qmk/qmk_firmware). You must still fork the main QMK repository if writing firmware for a *new* keyboard.

@@ -6,6 +6,6 @@ Based mainly off the [Miryoku](https://github.com/manna-harbour/miryoku) layout 
 
 Last built against commit https://github.com/qmk/qmk_firmware/commit/261e936c14c7b732a2fd6c9bd2a5ac4f405a987f.
 
-## Images 
+## Showcase
 
-![A picture of Empoleon's Iris CE from 2026. It's small.](img/irisce.jpg)
+![A showcase of all the lighting effects and layers on my Iris CE Rev 1.](img/showcase.gif)
